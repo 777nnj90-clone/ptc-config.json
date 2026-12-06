@@ -1,0 +1,10 @@
+{
+  "version": "11.4",
+  "updated": "2025-01-15",
+  "keys": {
+    "lifetime": ["PTC-LIFETIME-A7B3C9", "..."],
+    "timed": { "PTC-30DAY-S1T2U3": 30, "..." }
+  },
+  "premium_features": ["pt-toggle-adv-theme", "..."],
+  "checksum": "sha256:xxxxx"
+}
