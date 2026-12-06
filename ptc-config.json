@@ -1,22 +1,33 @@
 {
   "version": "11.4",
-  "updated": "2025-01-20T10:00:00Z",
-  "keys": {
-    "lifetime": [
-      "PTC-LIFETIME-A7B3C9",
-      "PTC-LIFETIME-D4E5F6",
-      "PTC-LIFETIME-G7H8I9",
-      "PTC-LIFETIME-J1K2L3",
-      "PTC-LIFETIME-M4N5O6"
-    ],
-    "timed": {
-      "PTC-90DAY-P7Q8R9": 90,
-      "PTC-30DAY-S1T2U3": 30,
-      "PTC-14DAY-V4W5X6": 14,
-      "PTC-7DAY-Y7Z8A9": 7,
-      "PTC-1DAY-B1C2D3": 1
-    }
+  "min_client_version": "11.3",
+  "checksum": "",
+  "lifetime_keys": [
+    "PTC-LIFETIME-A7B3C9",
+    "PTC-LIFETIME-D4E5F6",
+    "PTC-LIFETIME-G7H8I9",
+    "PTC-LIFETIME-J1K2L3",
+    "PTC-LIFETIME-M4N5O6"
+  ],
+  "timed_keys": {
+    "PTC-90DAY-P7Q8R9": 90,
+    "PTC-30DAY-S1T2U3": 30,
+    "PTC-14DAY-V4W5X6": 14,
+    "PTC-7DAY-Y7Z8A9": 7,
+    "PTC-1DAY-B1C2D3": 1
   },
-  "checksum": "COMPUTED_SHA256_OF_KEYS_STRING",
-  "signature": "COMPUTED_SHA256_OF_CHECKSUM_PLUS_SALT"
+  "premium_features": [
+    "pt-toggle-advtheme", "pt-toggle-soundboard", "pt-toggle-multiscreen", "pt-toggle-cursorupload",
+    "pt-toggle-analytics", "pt-toggle-encnotes", "pt-toggle-aimtrain", "pt-toggle-notifsound",
+    "pt-toggle-latency", "pt-toggle-gifrec", "pt-toggle-audiorec", "pt-toggle-voicerec",
+    "pt-toggle-imgcomp", "pt-toggle-colorpick", "pt-toggle-sannotate", "pt-toggle-jsrun",
+    "pt-toggle-favspots", "pt-toggle-statspro", "pt-toggle-zoompan", "pt-toggle-minimap",
+    "pt-toggle-heatmap", "pt-toggle-actlog", "pt-toggle-partyf", "pt-toggle-tzconv",
+    "pt-toggle-bracket", "pt-toggle-scoreboard", "pt-toggle-screnlock"
+  ],
+  "announcement": {
+    "show": false,
+    "message": ""
+  },
+  "force_reload": false
 }
